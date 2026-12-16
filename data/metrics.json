@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-14T22:35:02.750Z",
-  "verifiedOffers": 52,
-  "purchasableOffers": 42,
+  "generatedAt": "2026-12-16T01:09:46.540Z",
+  "verifiedOffers": 58,
+  "purchasableOffers": 48,
   "unavailableOffers": 10,
   "lowStockOffers": 13,
-  "productsWithTwoOrMoreVerifiedSuppliers": 0,
-  "productsWithTwoOrMorePurchasableSuppliers": 0,
-  "automaticSuppliers": 1,
+  "productsWithTwoOrMoreVerifiedSuppliers": 6,
+  "productsWithTwoOrMorePurchasableSuppliers": 6,
+  "automaticSuppliers": 2,
   "supplierOfferCounts": {
-    "dentalcost": 52
+    "dentalcost": 52,
+    "dentaltix": 6
   }
 }
