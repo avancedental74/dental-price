@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T12:26:26.949Z",
+  "generatedAt": "2026-12-25T12:13:04.754Z",
   "verifiedOffers": 52,
-  "purchasableOffers": 42,
-  "unavailableOffers": 10,
-  "lowStockOffers": 16,
+  "purchasableOffers": 41,
+  "unavailableOffers": 11,
+  "lowStockOffers": 13,
   "productsWithTwoOrMoreVerifiedSuppliers": 0,
   "productsWithTwoOrMorePurchasableSuppliers": 0,
   "automaticSuppliers": 1,
