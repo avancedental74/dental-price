@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T13:05:42.552Z",
-  "verifiedOffers": 53,
-  "purchasableOffers": 45,
-  "unavailableOffers": 8,
-  "lowStockOffers": 14,
+  "generatedAt": "2027-01-01T13:40:17.109Z",
+  "verifiedOffers": 51,
+  "purchasableOffers": 31,
+  "unavailableOffers": 20,
+  "lowStockOffers": 22,
   "productsWithTwoOrMoreVerifiedSuppliers": 1,
   "productsWithTwoOrMorePurchasableSuppliers": 1,
   "automaticSuppliers": 2,
   "supplierOfferCounts": {
-    "dentalcost": 52,
+    "dentalcost": 50,
     "dvd-dental": 1
   }
 }
